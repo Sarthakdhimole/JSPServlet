@@ -36,6 +36,11 @@
 					<th></th>
 					<td><input type="submit" name="operation" value="SignIn"></td>
 				</tr>
+				
+				<tr>
+					<th></th>
+					<td><a href="ForgetPasswordView.jsp">Forget Password</a></td>
+					</tr>
 
 			</table>
 

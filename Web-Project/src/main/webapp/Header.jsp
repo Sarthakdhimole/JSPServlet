@@ -22,7 +22,9 @@
 
 	<a href="LoginCtl?operation=logout">Logout</a> |
 	<a href="#">Add User</a> |
-	<a href="#">User List</a> |
+	<a href="UserListCtl.do">User List</a> |
+	<a href="MarksheetCtl">Marksheet</a> |
+	<a href="MarksheetListCtl">MarksheetList</a> |
 
 	<%
 	} else {

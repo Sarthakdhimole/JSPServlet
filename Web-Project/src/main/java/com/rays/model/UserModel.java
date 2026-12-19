@@ -280,4 +280,9 @@ public class UserModel {
 		return list;
 	}
 
+	public UserBean forgotPassword(String login) {
+		
+		return findByLogin(login);
+	}
+
 }
